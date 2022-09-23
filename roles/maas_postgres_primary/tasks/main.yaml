@@ -1,5 +1,5 @@
 ---
-# Playbook to install a R/W Postgres
+# Role to install a R/W Postgres
 - name: "Install Postgres"
   ansible.builtin.include_role:
     name: maas_postgres
@@ -8,4 +8,3 @@
 - name: "Configure Postgres Primary"
   import_tasks:
     configure_postgres_primary.yaml
-
