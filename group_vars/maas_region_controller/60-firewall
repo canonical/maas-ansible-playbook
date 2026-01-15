@@ -5,7 +5,8 @@ maas_region_tcp_ports:
 - 3128
 - 5240 			# MAAS port
 - 5241:5247
-- 5250:5270 	# region workers (RPC)
+- 5250:5274 # region workers (RPC) and communication between Rack Controller (specifically maas-agent) and Region Controller
+- 5281:5284 # Region Controller Temporal cluster membership gossip communication
 - 5432 			# postgres
 - 5443 			# MAAS https port
 - 8000
